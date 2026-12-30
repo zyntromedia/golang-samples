@@ -1,14 +1,14 @@
 module github.com/GoogleCloudPlatform/golang-samples/functions/functionsv2/firebase/remoteconfig
 
-go 1.25.0
+go 1.26.0
 
 require github.com/GoogleCloudPlatform/functions-framework-go v1.8.1
 
-require google.golang.org/protobuf v1.36.3
+require google.golang.org/protobuf v1.36.12
 
 require (
-	github.com/google/go-cmp v0.6.0 // indirect
-	github.com/stretchr/testify v1.10.0 // indirect
+	github.com/stretchr/testify v1.12.1 // indirect
+	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	golang.org/x/time v0.15.0 // indirect
 )
 
